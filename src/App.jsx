@@ -5,7 +5,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Todos from "./pages/Todos";
 import Contact from "./pages/Contact";
 import Navbar from "./components/Navbar";
-
+//for checking the commits
 function App() {
   return (
     // BrowserRouter enables routing in the app
